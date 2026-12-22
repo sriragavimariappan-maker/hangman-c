@@ -8,9 +8,9 @@ The program picks a random word. The player guesses one letter at a time and has
     ./hangman        (Windows: hangman.exe)
 
 ## Team members
-1. [Name - Register no.]
-2. [Name - Register no.]
-3. [Name - Register no.]
+1. SRIRAGAVI M - 7376262AD399
+2. VARSHA S - 7376262AD422
+3. SRILEKA C - 7376262AD397
 
 ## Screenshots
 Output screenshots are in this repository.
